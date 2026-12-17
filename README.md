@@ -5,7 +5,7 @@ A static portfolio for GitHub Pages. No build step or package installation.
 ## Files
 
 - `index.html`: homepage, experience, about, and contact
-- Eight project pages: hardware, embedded systems, and design-team work
+- Nine project pages: hardware, embedded systems, and design-team work
 - `site.css` and `site.js`: responsive layout, mobile navigation, and image viewer
 - `assets/`: board renders, full schematic PDFs, schematic previews, and PCB portfolio
 
